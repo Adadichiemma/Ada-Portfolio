@@ -1,0 +1,241 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+.main-container{
+    margin:  0 auto;
+    max-width: 1200px;
+    width: 90%;
+}
+
+.contain{
+    display: flex;
+    background-color: yellow;
+    width: 100%;
+    position: relative;
+    top: 0;
+    left: 0;
+    
+}
+.contain-one {
+    width: 50%;
+    height: 140vh;
+    background: rgb(252, 251, 251);
+    
+}
+
+.contain-one .contain-one-sub{
+    background-color: white;
+    box-shadow: 0 0 3px rgb(223, 222, 222);
+    border: none;
+    margin: 200px 20px;
+    border-radius: 8px;
+}
+
+
+.contain-one-sub .sub-one-h{
+    margin-bottom: 3px;
+    color: firebrick;
+    font-size: 2rem;
+    letter-spacing: 1px;
+    padding: 1rem 1.5rem;
+
+}
+
+.contain-one-sub .sub-one-p{
+    line-height: 1;
+    letter-spacing: 1px;
+    font-size: 3.7rem;
+    padding: 10px 15px;
+    color: rgb(88, 85, 85);
+
+}
+
+.contain-one .contain-one-sub2{
+   
+   width: 440px;
+   height: 100px;
+   position: absolute;
+   bottom: 2px;
+   left: 40px;
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+   
+}
+
+.contain-one-sub2 .sub2-div1{
+    
+    width: 200px;
+    background: linear-gradient(45deg, black,gray,black);
+    color: white;
+    padding: 20px 0px;
+    border-radius: 4px;
+    box-shadow: 1px 1px 3px black;
+    text-align: center; 
+    font-size: 1.2rem;
+    font-weight: 400; 
+    cursor: pointer;
+}
+
+.sub2-div1:hover{
+    background: linear-gradient(45deg, rgb(212, 209, 209),rgb(155, 154, 154),silver);
+    color: black;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+.contain-one-sub2 .sub2-div2{
+    background: linear-gradient(45deg, rgb(239, 233, 233), rgb(242, 233, 233),gray);
+    color: black;
+    width: 200px;
+     padding: 20px 0px;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 400;
+    cursor: pointer;
+    border-radius: 4px;
+    box-shadow: 1px 1px 3px silver;
+    transition: all .5s;
+}
+
+.sub2-div2:hover{
+    background: linear-gradient(180deg,black, gray, black);
+    color: snow;
+    font-size: 1.1rem;
+
+    width: 202px;
+    font-weight: 500;
+}
+
+/****8888888888888888888888888888888888888888888888888888888888888888888888888888*/
+
+
+.contain-two{
+
+    width: 50%;
+    height: 140vh;
+    background: linear-gradient(45deg, black, rgb(0, 25, 0), rgb(31, 22, 0));
+}
+
+.contain-two .contain-two-img{
+    width: 100%;
+    height: 700px;
+    border-radius: 10px;
+    border: none;
+    margin: 120px 50px;
+    
+    background: url('clive-thibela-9kQBQqY_xrk-unsplash.jpg') no-repeat center center/cover;   
+}
+
+.contain-two .contain-two-div-1{
+
+     background: rgb(230, 228, 228);
+     width: 200px;
+     height: 1px;
+     position: absolute;
+     right: 740px;
+     top: 890px;
+     box-shadow: 0 0 3px;
+     border: none;
+}
+
+
+.contain-two .contain-two-div-2{
+    background: rgb(11, 11, 11);
+    border: 1px solid white;
+    width: 200px;
+    position: absolute;
+    right: 550px;
+    bottom: 20px;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+    padding: 20px 0px;
+    box-shadow: 0px 0px 3px snow;
+    border-radius: 4px;
+    font-size: 1.2rem;
+    font-weight: 400;
+    transition: all .5s;
+}
+
+.contain-two-div-2:hover{
+    color: black;
+    background: linear-gradient(45deg, white,rgb(184, 180, 180),rgb(217, 217, 217));
+}
+
+/*========================Navigation==========================================*/
+
+nav{
+
+    position: relative;
+    bottom: 910px;
+    left: 100px;
+    width: 85%;
+    height: 12vh;
+    background: rgb(15, 15, 15);
+    border-radius: 10px;
+    box-shadow: 0 0 3px,
+                1px 1px 3px,
+                0px 1px 3px,
+                1px 1px 3px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: snow;
+
+}
+
+.nav-logo{
+    margin: 0 10px;
+}
+
+.nav-logo .head-logo{
+    font-size: 1.6rem;
+    font-weight: 900;
+    color: plum;
+    transition: .3s;
+}
+
+.head-logo span{
+    color: seashell;
+    font-size: 2rem;
+}
+
+nav .nav-links{
+   display: flex; 
+   list-style: none;
+}
+
+.nav-links a{
+    text-decoration: none;
+    padding: 0 9px;
+    color: snow;
+    font-size: 1.2rem;
+    transition: all 1s;
+    
+}
+
+.nav-links a:hover{
+    text-decoration: overline;
+    padding: 0 9px;
+    color: rgb(172, 168, 168);
+    font-size: 1.3rem;
+    
+}
+
+.icon {
+    position: absolute;
+    right: 10px;
+    bottom: 400px;
+    margin: 20px 20px;
+    color: rgb(248, 248, 249);
+    display: flex;
+    flex-direction: column;
+    transition: .4s;
+}
